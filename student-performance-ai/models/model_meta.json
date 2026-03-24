@@ -1,0 +1,5 @@
+{
+  "melhor_algoritmo": "Regressão Logística",
+  "precisao": 0.8571428571428571,
+  "ficheiro_modelo": "best_model.joblib"
+}
